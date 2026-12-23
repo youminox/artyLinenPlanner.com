@@ -3,7 +3,7 @@ export const SITE_NAME = "PartyLinenPlanner.com";
 export const SITE_TAGLINE = "Tablecloth Size Calculator, Event Linen Budgets & Buying Guides";
 export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
 
-export const OWNER_NAME = "CARLOS LINGAN BORJA";
+export const OWNER_NAME = "CARLOS EDEN LINGAN BORJA";
 export const OWNER_LOCATION = "Lima, Peru";
 export const OWNER_EMAIL = "info@charlielingan.com";
 
@@ -92,6 +92,10 @@ export const organizationLd = {
   email: OWNER_EMAIL,
   founder: {
     "@type": "Person",
-    name: OWNER_NAME,
+    name: "Carlos Eden Lingan Borja",
+    alternateName: "Charlie Lingan",
+    email: OWNER_EMAIL,
+    url: "https://charlielingan.com",
+    sameAs: ["https://charlielingan.com"],
   },
 };

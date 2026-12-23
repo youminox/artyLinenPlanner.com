@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CLUSTERS, OWNER_EMAIL, OWNER_LOCATION, OWNER_NAME, SITE_NAME } from "@/lib/site";
+import { CLUSTERS, OWNER_EMAIL, SITE_NAME } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -15,7 +15,7 @@ export default function Footer() {
               for wedding planners, catering teams, and family events.
             </p>
             <p className="text-xs text-[#9c9284]">
-              Operated by {OWNER_NAME} ({OWNER_LOCATION}) ·{" "}
+              Official contact:{" "}
               <a href={`mailto:${OWNER_EMAIL}`} className="underline hover:text-white">
                 {OWNER_EMAIL}
               </a>
@@ -83,7 +83,14 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-xs text-[#9c9284] sm:flex-row sm:items-center">
           <p>
-            &copy; {new Date().getFullYear()} {SITE_NAME}. All rights reserved.
+            &copy; {new Date().getFullYear()} {SITE_NAME}. This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja"
+              className="font-semibold text-white underline decoration-[#c99a49]/70 underline-offset-2 hover:text-[#c99a49]"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <p>
             As an Amazon Associate, {SITE_NAME} earns from qualifying purchases.
